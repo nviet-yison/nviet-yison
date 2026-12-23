@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+    .branch { stroke-dasharray: 200; animation: drawLine 12s ease-in-out infinite; }
+    .row { animation: fadeRow 12s ease-in-out infinite; }
+    @keyframes drawLine {
+      0%, 5% { stroke-dashoffset: 200; }
+      20%, 82% { stroke-dashoffset: 0; }
+      92%, 100% { stroke-dashoffset: 200; }
+    }
+    @keyframes fadeRow {
+      0%, 6% { opacity: 0; transform: translateX(-8px); }
+      18%, 82% { opacity: 1; transform: translateX(0); }
+      92%, 100% { opacity: 0; transform: translateX(-8px); }
+    }
+  
+  </style>
+  <rect x="1" y="1" width="1278" height="248" rx="18" fill="#120E1A" stroke="#2A203B" stroke-width="2"/>
+  
+    <text x="42" y="42" font-size="15" font-weight="700" fill="#A897BF">$ git log --graph --oneline</text>
+    <line class="branch" x1="56" y1="73" x2="56" y2="199" stroke="#6239A3" stroke-width="3" stroke-linecap="round"/>
+    
+      <g class="row" style="animation-delay:0.00s">
+        <circle cx="56" cy="73" r="6" fill="#C4B5FD"/>
+        <text x="82" y="78" font-size="16" fill="#8B5CF6" font-weight="700">0fcdc12</text>
+        <text x="172" y="78" font-size="16" fill="#F4EEFC">Building Funtan — a lightweight hub for Vietnamese game localizations<tspan fill="#C4B5FD" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+        <text x="1236" y="78" text-anchor="end" font-size="14" fill="#A897BF">today</text>
+      </g>
+    
+      <g class="row" style="animation-delay:0.35s">
+        <circle cx="56" cy="115" r="6" fill="#8B5CF6"/>
+        <text x="82" y="120" font-size="16" fill="#8B5CF6" font-weight="700">d8027b4</text>
+        <text x="172" y="120" font-size="16" fill="#F4EEFC">Crafting custom boss overhauls and arenas for FromSoftware games</text>
+        <text x="1236" y="120" text-anchor="end" font-size="14" fill="#A897BF">this week</text>
+      </g>
+    
+      <g class="row" style="animation-delay:0.70s">
+        <circle cx="56" cy="157" r="6" fill="#8B5CF6"/>
+        <text x="82" y="162" font-size="16" fill="#8B5CF6" font-weight="700">e2ee0cf</text>
+        <text x="172" y="162" font-size="16" fill="#F4EEFC">Shipped desktop translation tools and Vietnamese patches for PC games</text>
+        <text x="1236" y="162" text-anchor="end" font-size="14" fill="#A897BF">last month</text>
+      </g>
+    
+      <g class="row" style="animation-delay:1.05s">
+        <circle cx="56" cy="199" r="6" fill="#8B5CF6"/>
+        <text x="82" y="204" font-size="16" fill="#8B5CF6" font-weight="700">2224016</text>
+        <text x="172" y="204" font-size="16" fill="#F4EEFC">Started modding games and building automation scripts</text>
+        <text x="1236" y="204" text-anchor="end" font-size="14" fill="#A897BF">2024</text>
+      </g>
+    
+  
+</svg>

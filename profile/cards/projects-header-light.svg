@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="66" viewBox="0 0 1280 66" role="img">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="1278" height="64" rx="18" fill="#F8F5FC" stroke="#E4D7F5" stroke-width="2"/>
+  
+    <text x="42" y="40" font-size="15" font-weight="700" fill="#6E5B85">FEATURED PROJECT</text>
+  
+</svg>

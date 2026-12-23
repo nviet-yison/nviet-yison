@@ -1,0 +1,138 @@
+{
+  "username": "nviet-yison",
+  "name": "Nviet",
+  "role": "Game Modder & Localization Developer — doing it for the love of the game.",
+  "location": "Hanoi, Vietnam",
+  "about": [
+    {
+      "message": "Building Funtan — a lightweight hub for Vietnamese game localizations",
+      "date": "today"
+    },
+    {
+      "message": "Crafting custom boss overhauls and arenas for FromSoftware games",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped desktop translation tools and Vietnamese patches for PC games",
+      "date": "last month"
+    },
+    {
+      "message": "Started modding games and building automation scripts",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "Rust",
+      "icon": "siRust"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Tauri",
+      "icon": "siTauri"
+    },
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Linux",
+      "icon": "siLinux"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Funtan",
+      "url": "https://github.com/nviet-yison/Funtan",
+      "description": "Free Vietnamese game localization hub with auto path detection, one-click install and backup.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": [
+        "game-mod",
+        "localization",
+        "desktop-app"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@nviet-yison",
+      "url": "https://github.com/nviet-yison",
+      "icon": "siGithub"
+    },
+    {
+      "name": "Discord",
+      "handle": "Discord",
+      "url": "https://discord.com/users/1160128050684493865",
+      "icon": "siDiscord"
+    },
+    {
+      "name": "TikTok",
+      "handle": "@n.viet6",
+      "url": "https://www.tiktok.com/@n.viet6",
+      "icon": "siTiktok"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F8F5FC",
+      "border": "#E4D7F5",
+      "text": "#1E132B",
+      "secondary": "#6E5B85",
+      "squares": [
+        "#EFE8F8",
+        "#DEC9F6",
+        "#C094F2",
+        "#9B5DE5",
+        "#6B21A8"
+      ],
+      "avatarShades": [
+        "#EFE8F8",
+        "#E2D0F7",
+        "#CBA9F3",
+        "#B07CEB",
+        "#9353DF",
+        "#7432BF",
+        "#4C1D95"
+      ]
+    },
+    "dark": {
+      "card": "#120E1A",
+      "border": "#2A203B",
+      "text": "#F4EEFC",
+      "secondary": "#A897BF",
+      "squares": [
+        "#1E172B",
+        "#3B255E",
+        "#6239A3",
+        "#8B5CF6",
+        "#C4B5FD"
+      ],
+      "avatarShades": [
+        "#1E172B",
+        "#31204E",
+        "#4C2E7C",
+        "#6B42B0",
+        "#8B5CF6",
+        "#B191FA",
+        "#DDD6FE"
+      ]
+    }
+  }
+}
