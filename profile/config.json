@@ -1,23 +1,23 @@
 {
   "username": "nviet-yison",
   "name": "Nviet",
-  "role": "Game Modder & Localization Developer — doing it for the love of the game.",
-  "location": "Hanoi, Vietnam",
+  "role": "Modder & Việt hóa game — làm vì đam mê",
+  "location": "Hà Nội, Việt Nam",
   "about": [
     {
-      "message": "Building Funtan — a lightweight hub for Vietnamese game localizations",
-      "date": "today"
+      "message": "Đang phát triển Funtan — kho game Việt hóa gọn nhẹ",
+      "date": "hôm nay"
     },
     {
-      "message": "Crafting custom boss overhauls and arenas for FromSoftware games",
-      "date": "this week"
+      "message": "Làm mod boss và đấu trường cho các game FromSoftware",
+      "date": "tuần này"
     },
     {
-      "message": "Shipped desktop translation tools and Vietnamese patches for PC games",
-      "date": "last month"
+      "message": "Ra mắt tool dịch và bản Việt hóa cho nhiều game PC",
+      "date": "tháng trước"
     },
     {
-      "message": "Started modding games and building automation scripts",
+      "message": "Bắt đầu vọc mod game và viết script tự động hóa",
       "date": "2024"
     }
   ],
@@ -59,12 +59,12 @@
     {
       "name": "Funtan",
       "url": "https://github.com/nviet-yison/Funtan",
-      "description": "Free Vietnamese game localization hub with auto path detection, one-click install and backup.",
+      "description": "Kho game Việt hóa miễn phí — tự tìm đường dẫn, cài nhanh và sao lưu 1 chạm.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
       "tags": [
+        "viet-hoa",
         "game-mod",
-        "localization",
         "desktop-app"
       ]
     }

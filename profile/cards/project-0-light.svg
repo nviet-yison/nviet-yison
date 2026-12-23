@@ -18,21 +18,21 @@
     <text x="42" y="52" font-size="24" font-weight="700" fill="#6B21A8">Funtan</text>
     <circle cx="1110" cy="44" r="6" fill="#3178C6"/>
     <text x="1126" y="49" font-size="15" font-weight="600" fill="#1E132B">TypeScript</text>
-    <text x="42" y="88" font-size="16" fill="#6E5B85">Free Vietnamese game localization hub with auto path detection, one-click install and backup.</text>
+    <text x="42" y="88" font-size="16" fill="#6E5B85">Kho game Việt hóa miễn phí — tự tìm đường dẫn, cài nhanh và sao lưu 1 chạm.</text>
     
       <g class="tag" style="animation-delay:0.20s">
         <rect x="42" y="112" width="96" height="28" rx="8" fill="#DEC9F6" stroke="#E4D7F5" stroke-width="1"/>
-        <text x="90" y="131" text-anchor="middle" font-size="13" fill="#1E132B">game-mod</text>
+        <text x="90" y="131" text-anchor="middle" font-size="13" fill="#1E132B">viet-hoa</text>
       </g>
     
       <g class="tag" style="animation-delay:0.35s">
-        <rect x="148" y="112" width="132" height="28" rx="8" fill="#DEC9F6" stroke="#E4D7F5" stroke-width="1"/>
-        <text x="214" y="131" text-anchor="middle" font-size="13" fill="#1E132B">localization</text>
+        <rect x="148" y="112" width="96" height="28" rx="8" fill="#DEC9F6" stroke="#E4D7F5" stroke-width="1"/>
+        <text x="196" y="131" text-anchor="middle" font-size="13" fill="#1E132B">game-mod</text>
       </g>
     
       <g class="tag" style="animation-delay:0.50s">
-        <rect x="290" y="112" width="123" height="28" rx="8" fill="#DEC9F6" stroke="#E4D7F5" stroke-width="1"/>
-        <text x="351.5" y="131" text-anchor="middle" font-size="13" fill="#1E132B">desktop-app</text>
+        <rect x="254" y="112" width="123" height="28" rx="8" fill="#DEC9F6" stroke="#E4D7F5" stroke-width="1"/>
+        <text x="315.5" y="131" text-anchor="middle" font-size="13" fill="#1E132B">desktop-app</text>
       </g>
     
   

@@ -106,8 +106,8 @@ function svgWrap(w, h, theme, styles, body) {
 function sampleBadge(theme, x, y) {
   if (hasRealData) return "";
   return `<g transform="translate(${x}, ${y})">
-    <rect width="98" height="22" rx="6" fill="${theme.squares[1]}" stroke="${theme.border}" stroke-width="1"/>
-    <text x="49" y="15" text-anchor="middle" font-size="11" fill="${theme.secondary}">Sample data</text>
+    <rect width="104" height="22" rx="6" fill="${theme.squares[1]}" stroke="${theme.border}" stroke-width="1"/>
+    <text x="52" y="15" text-anchor="middle" font-size="11" fill="${theme.secondary}">Dữ liệu mẫu</text>
   </g>`;
 }
 
@@ -129,16 +129,39 @@ function renderHeader(theme, mode, avatarRaw) {
   const shades = theme.avatarShades;
 
   if (avatarRaw) {
+    const isBg = new Uint8Array(40 * 40);
+    const queue = [];
+    for (let i = 0; i < 40; i++) {
+      for (const [x, y] of [[i, 0], [i, 39], [0, i], [39, i]]) {
+        const p = y * 40 + x;
+        if (!isBg[p] && avatarRaw[p] > 235) {
+          isBg[p] = 1;
+          queue.push(p);
+        }
+      }
+    }
+    while (queue.length) {
+      const p = queue.shift();
+      const x = p % 40, y = Math.floor(p / 40);
+      for (const [nx, ny] of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]]) {
+        if (nx >= 0 && nx < 40 && ny >= 0 && ny < 40) {
+          const np = ny * 40 + nx;
+          if (!isBg[np] && avatarRaw[np] > 235) {
+            isBg[np] = 1;
+            queue.push(np);
+          }
+        }
+      }
+    }
+
     for (let y = 0; y < 40; y++) {
       for (let x = 0; x < 40; x++) {
-        const lum = avatarRaw[y * 40 + x]; // 0 dark .. 255 bright
-        if (lum > 242) {
-          // plain bright background -> empty square
+        const p = y * 40 + x;
+        const lum = avatarRaw[p];
+        if (isBg[p]) {
           avatarSvg += `<rect x="${startX + x * (cell + gap)}" y="${startY + y * (cell + gap)}" width="${cell}" height="${cell}" rx="2" fill="${shades[0]}" opacity="0.45"/>`;
           continue;
         }
-        // In light mode: darker pixel -> darker purple (higher index).
-        // In dark mode: brighter pixel -> brighter purple (higher index) so face reads clearly.
         const norm = lum / 255;
         let idx = mode === "light"
           ? Math.min(6, Math.max(1, Math.floor((1 - norm) * 6.5) + 1))
@@ -276,7 +299,7 @@ function renderStack(theme) {
   `;
 
   const body = `
-    <text x="42" y="38" font-size="15" font-weight="700" fill="${theme.secondary}">STACK</text>
+    <text x="42" y="38" font-size="15" font-weight="700" fill="${theme.secondary}">CÔNG CỤ</text>
     ${tiles}
   `;
   return svgWrap(w, h, theme, styles, body);
@@ -323,7 +346,7 @@ function renderStats(theme) {
   `;
 
   const body = `
-    <text x="32" y="38" font-size="15" font-weight="700" fill="${theme.secondary}">STATS</text>
+    <text x="32" y="38" font-size="15" font-weight="700" fill="${theme.secondary}">THỐNG KÊ</text>
     ${sampleBadge(theme, w - 122, 20)}
     ${towers}
   `;
@@ -375,7 +398,7 @@ function renderLanguages(theme) {
   `;
 
   const body = `
-    <text x="32" y="38" font-size="15" font-weight="700" fill="${theme.secondary}">LANGUAGES</text>
+    <text x="32" y="38" font-size="15" font-weight="700" fill="${theme.secondary}">NGÔN NGỮ</text>
     ${sampleBadge(theme, w - 122, 20)}
     ${gridSvg}
     ${legend}
@@ -435,17 +458,17 @@ function renderStreak(theme) {
   `;
 
   const body = `
-    <text x="42" y="40" font-size="15" font-weight="700" fill="${theme.secondary}">CONTRIBUTIONS &amp; STREAK</text>
+    <text x="42" y="40" font-size="15" font-weight="700" fill="${theme.secondary}">ĐÓNG GÓP &amp; CHUỖI NGÀY</text>
     ${sampleBadge(theme, w - 132, 20)}
     ${graphSvg}
     <g transform="translate(960, 74)">
-      <text x="0" y="18" font-size="13" fill="${theme.secondary}">TOTAL CONTRIBUTIONS</text>
+      <text x="0" y="18" font-size="13" fill="${theme.secondary}">TỔNG ĐÓNG GÓP</text>
       <text x="0" y="48" font-size="28" font-weight="700" fill="${theme.text}">${ghData.totalContributions}</text>
-      <text x="0" y="88" font-size="13" fill="${theme.secondary}">LONGEST STREAK</text>
-      <text x="0" y="116" font-size="24" font-weight="700" fill="${theme.squares[4]}">${longest} days</text>
+      <text x="0" y="88" font-size="13" fill="${theme.secondary}">CHUỖI DÀI NHẤT</text>
+      <text x="0" y="116" font-size="24" font-weight="700" fill="${theme.squares[4]}">${longest} ngày</text>
       <text x="0" y="136" font-size="12" fill="${theme.secondary}">${esc(bestRange)}</text>
-      <text x="160" y="88" font-size="13" fill="${theme.secondary}">CURRENT</text>
-      <text x="160" y="116" font-size="24" font-weight="700" fill="${theme.text}">${currentStreak} days</text>
+      <text x="160" y="88" font-size="13" fill="${theme.secondary}">HIỆN TẠI</text>
+      <text x="160" y="116" font-size="24" font-weight="700" fill="${theme.text}">${currentStreak} ngày</text>
     </g>
   `;
   return svgWrap(w, h, theme, styles, body);
@@ -453,7 +476,7 @@ function renderStreak(theme) {
 
 function renderProjectsHeader(theme) {
   return svgWrap(1280, 66, theme, "", `
-    <text x="42" y="40" font-size="15" font-weight="700" fill="${theme.secondary}">FEATURED PROJECT</text>
+    <text x="42" y="40" font-size="15" font-weight="700" fill="${theme.secondary}">DỰ ÁN NỔI BẬT</text>
   `);
 }
 
@@ -530,7 +553,7 @@ function renderFooter(theme) {
   const body = `
     <text x="42" y="60" font-size="16" font-weight="700" fill="${theme.text}">$ git push origin main</text>
     ${bar}
-    <text class="done" x="1238" y="60" text-anchor="end" font-size="16" font-weight="600" fill="${theme.squares[4]}">Everything up-to-date</text>
+    <text class="done" x="1238" y="60" text-anchor="end" font-size="16" font-weight="600" fill="${theme.squares[4]}">Mọi thứ đã cập nhật</text>
   `;
   return svgWrap(w, h, theme, styles, body);
 }

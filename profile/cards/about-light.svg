@@ -26,29 +26,29 @@
     
       <g class="row" style="animation-delay:0.00s">
         <circle cx="56" cy="73" r="6" fill="#6B21A8"/>
-        <text x="82" y="78" font-size="16" fill="#9B5DE5" font-weight="700">0fcdc12</text>
-        <text x="172" y="78" font-size="16" fill="#1E132B">Building Funtan — a lightweight hub for Vietnamese game localizations<tspan fill="#6B21A8" font-weight="700"> (HEAD -&gt; main)</tspan></text>
-        <text x="1236" y="78" text-anchor="end" font-size="14" fill="#6E5B85">today</text>
+        <text x="82" y="78" font-size="16" fill="#9B5DE5" font-weight="700">eb98811</text>
+        <text x="172" y="78" font-size="16" fill="#1E132B">Đang phát triển Funtan — kho game Việt hóa gọn nhẹ<tspan fill="#6B21A8" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+        <text x="1236" y="78" text-anchor="end" font-size="14" fill="#6E5B85">hôm nay</text>
       </g>
     
       <g class="row" style="animation-delay:0.35s">
         <circle cx="56" cy="115" r="6" fill="#9B5DE5"/>
-        <text x="82" y="120" font-size="16" fill="#9B5DE5" font-weight="700">d8027b4</text>
-        <text x="172" y="120" font-size="16" fill="#1E132B">Crafting custom boss overhauls and arenas for FromSoftware games</text>
-        <text x="1236" y="120" text-anchor="end" font-size="14" fill="#6E5B85">this week</text>
+        <text x="82" y="120" font-size="16" fill="#9B5DE5" font-weight="700">5db9f8a</text>
+        <text x="172" y="120" font-size="16" fill="#1E132B">Làm mod boss và đấu trường cho các game FromSoftware</text>
+        <text x="1236" y="120" text-anchor="end" font-size="14" fill="#6E5B85">tuần này</text>
       </g>
     
       <g class="row" style="animation-delay:0.70s">
         <circle cx="56" cy="157" r="6" fill="#9B5DE5"/>
-        <text x="82" y="162" font-size="16" fill="#9B5DE5" font-weight="700">e2ee0cf</text>
-        <text x="172" y="162" font-size="16" fill="#1E132B">Shipped desktop translation tools and Vietnamese patches for PC games</text>
-        <text x="1236" y="162" text-anchor="end" font-size="14" fill="#6E5B85">last month</text>
+        <text x="82" y="162" font-size="16" fill="#9B5DE5" font-weight="700">374bcdc</text>
+        <text x="172" y="162" font-size="16" fill="#1E132B">Ra mắt tool dịch và bản Việt hóa cho nhiều game PC</text>
+        <text x="1236" y="162" text-anchor="end" font-size="14" fill="#6E5B85">tháng trước</text>
       </g>
     
       <g class="row" style="animation-delay:1.05s">
         <circle cx="56" cy="199" r="6" fill="#9B5DE5"/>
-        <text x="82" y="204" font-size="16" fill="#9B5DE5" font-weight="700">2224016</text>
-        <text x="172" y="204" font-size="16" fill="#1E132B">Started modding games and building automation scripts</text>
+        <text x="82" y="204" font-size="16" fill="#9B5DE5" font-weight="700">0692da3</text>
+        <text x="172" y="204" font-size="16" fill="#1E132B">Bắt đầu vọc mod game và viết script tự động hóa</text>
         <text x="1236" y="204" text-anchor="end" font-size="14" fill="#6E5B85">2024</text>
       </g>
     
